@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Sudoku",
+    "slug": "sudoku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF8E7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mahfuzzayn.sudoku"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8E7",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.mahfuzzayn.sudoku",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7c4678a4-f761-483b-8afb-75a5b952db24"
+      }
+    }
+  }
+}
